@@ -1,4 +1,8 @@
 body{
     background-color: rgb(203, 197, 211);
     color: rgba(0, 47, 255, 0.942);
+    td{
+        border: 2px solid rgb(58, 19, 19);
+    }
+    
 }
